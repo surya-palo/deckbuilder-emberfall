@@ -1,8 +1,8 @@
 # deckbuilder-v2-20261213
 
-[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/surya-palo/deckbuilder-v2-20261213/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/surya-palo/deckbuilder-v2-20261213/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/surya-palo/deckbuilder-emberfall/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/surya-palo/deckbuilder-emberfall/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 **Emberfall — Ashes of the Ninth Bell**: a complete offline roguelike deckbuilder in one static page. Climb a 13-floor branching map (combat, elites, shops, rests, events), draft from 30 original cards (attacks, skills, powers; poison, strength, block and shard engines), read enemy intents, spend 3 Energy a turn, collect relics and potions, and silence the Ninth Bell Warden. Deterministic seed (`?seed=`), keyboard play (1–9, Space), WebAudio synth sound, no network, no build step.
 
